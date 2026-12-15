@@ -95,6 +95,6 @@ All eight take about two hours on one core.
 
 The code is released under the MIT licence (`LICENSE`). The travel-network data
 in `data/processed/` and `data/corrections/` are released under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reported-case
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`data/LICENSE.md`). The reported-case
 and arrivals data in `data/raw/` remain under the terms of their original
 sources.
