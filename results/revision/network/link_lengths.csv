@@ -1,0 +1,123 @@
+country,a,b,mode,km,travellers
+fiji,Malolo(Tropica/Malolo/Likuliku/Castaway),Nadi,sea,26.75358575758624,395
+fiji,Nadi,Vuda(Bounty Island),sea,18.82662284287115,72
+fiji,Malolo(Tokoriki Island),Nadi,sea,42.536279611502195,36
+fiji,Malolo(Tadrai/Mana),Nadi,sea,35.17050327706484,96
+fiji,Nadi,Vuda(Treasure/Beachconber),sea,23.554237684887227,48
+fiji,Malolo(Matamanoa Island),Nadi,sea,41.36035364273109,17
+fiji,Bua/Macuata/Cakaudrove,Sawakasa,sea,164.5003168590723,960
+fiji,Naviti(Paradise/MantaRay/Barefoot),Vuda(Lautoka),sea,55.19899633672284,288
+fiji,Vuda(Lautoka),Yasawa,sea,93.13522698999806,266
+fiji,Naviti,Vuda(Lautoka),sea,48.85392890360546,60
+fiji,Malolo(Tropica/Malolo/Likuliku/Castaway),Vuda(Bounty Island),sea,15.595177461160958,40
+fiji,Malolo(Tadrai/Mana),Malolo(Tropica/Malolo/Likuliku/Castaway),sea,10.262649443972872,64
+fiji,Malolo(Tadrai/Mana),Vuda(Bounty Island),sea,19.495559233425375,56
+fiji,Vuda(Bounty Island),Vuda(Treasure/Beachconber),sea,4.90257864359059,40
+fiji,Kadavu,Suva,sea,93.25639196574183,1304
+fiji,Naviti(Paradise/MantaRay/Barefoot),Vuda(Treasure/Beachconber),sea,54.03586054800481,48
+fiji,Naviti,Naviti(Paradise/MantaRay/Barefoot),sea,15.03755281854161,24
+fiji,Malolo(Tokoriki Island),Vuda(Treasure/Beachconber),sea,19.430664279051832,32
+fiji,Malolo(Matamanoa Island),Malolo(Tokoriki Island),sea,7.168927174419137,16
+fiji,Malolo(Tadrai/Mana),Vuda(Treasure/Beachconber),sea,15.423442762717062,20
+fiji,Malolo(Matamanoa Island),Vuda(Treasure/Beachconber),sea,20.102407806576085,24
+fiji,Naviti,Yasawa,sea,71.93291837583796,40
+fiji,Nadi,Yasawa,air,114.99102263058343,120
+fiji,Malolo(Tropica/Malolo/Likuliku/Castaway),Nadi,air,26.75358575758624,395
+fiji,Nadi,Serua,air,85.02678798740214,1963
+fiji,Nadi,Suva,air,114.83344846710821,4800
+fiji,Nadi,Tavuki,air,159.5968051928101,240
+fiji,Bua/Macuata/Cakaudrove,Nadi,air,256.80880039947726,6000
+fiji,Nadi,Wainikeli,air,312.33712716555965,160
+fiji,Moala,Serua,air,193.53016680584557,120
+fiji,Ovalau,Serua,air,101.26797519882803,640
+fiji,Bua/Macuata/Cakaudrove,Serua,air,242.9584707192637,1716
+fiji,Serua,Wainikeli,air,276.8031436163636,480
+fiji,Suva,Tavuki,air,105.29701579378141,160
+fiji,Lakeba,Suva,air,291.45266808342103,128
+fiji,Cicia,Suva,air,241.60894835121655,80
+fiji,Lomaloma/Mualevu,Suva,air,294.27521408072994,112
+fiji,LomaivitiOtherIslands,Suva,air,82.91376022238519,27
+fiji,Koro,Suva,air,136.8586169760102,160
+fiji,Bua/Macuata/Cakaudrove,Suva,air,213.80609871294655,3600
+fiji,Suva,Wainikeli,air,240.29052129302028,160
+fiji,Nadi,Vuda(Lautoka),road,21.884527699656086,9554
+fiji,Sawakasa,Suva,road,51.49415043358266,8578
+fiji,Serua,Suva,road,40.11031055087023,2618
+french_polynesia,Bora Bora,Fakarava,air,654.8927888852859,45
+french_polynesia,Bora Bora,Huahine,air,80.99361026780106,189
+french_polynesia,Bora Bora,Maupiti,air,55.99123500325702,30
+french_polynesia,Bora Bora,Moorea,air,231.98809833385624,159
+french_polynesia,Bora Bora,Raiatea,air,46.58789373616913,303
+french_polynesia,Bora Bora,Rangiroa,air,473.9076878183526,106
+french_polynesia,Bora Bora,Taha'a,sea,28.51814865542278,154
+french_polynesia,Bora Bora,Tikehau,air,410.9101714460002,60
+french_polynesia,Huahine,Moorea,air,153.59783577528546,136
+french_polynesia,Huahine,Moorea,sea,153.59783577528546,136
+french_polynesia,Moorea,Raiatea,air,188.54137234337733,45
+french_polynesia,Hiva Oa,Nuku Hiva,air,158.71897992552195,83
+french_polynesia,Nuku Hiva,Ua Huka,air,63.08304044012612,98
+french_polynesia,Nuku Hiva,Ua Pou,air,58.88828572467441,128
+french_polynesia,Huahine,Raiatea,air,47.3914942230018,426
+french_polynesia,Huahine,Raiatea,sea,47.3914942230018,426
+french_polynesia,Maupiti,Raiatea,air,95.75098294012213,106
+french_polynesia,Raiatea,Rangiroa,air,457.823145460756,7
+french_polynesia,Raiatea,Taha'a,sea,21.78511109320989,154
+french_polynesia,Raiatea,Tikehau,air,399.1787340510746,7
+french_polynesia,Fakarava,Rangiroa,air,231.10012118526907,68
+french_polynesia,Mataiva,Rangiroa,air,124.66107808170187,15
+french_polynesia,Rangiroa,Tikehau,air,74.26115963738636,83
+french_polynesia,Rimatara,Rurutu,air,150.97856009119013,30
+french_polynesia,Rurutu,Tubuai,air,215.39784758325442,37
+french_polynesia,Ahe,Tahiti,air,480.9609970566532,76
+french_polynesia,Arutua,Tahiti,air,393.70519425474487,76
+french_polynesia,Bora Bora,Tahiti,air,257.7981079613938,1790
+french_polynesia,Fakarava,Tahiti,air,451.30132045773587,174
+french_polynesia,Gambier,Tahiti,air,1641.855654777218,76
+french_polynesia,Hao,Tahiti,air,921.4207345295658,106
+french_polynesia,Hiva Oa,Tahiti,air,1429.4553156858121,244
+french_polynesia,Huahine,Tahiti,sea,178.1706279406647,76
+french_polynesia,Makemo,Tahiti,air,639.2013474000973,83
+french_polynesia,Manihi,Tahiti,air,521.530843553868,76
+french_polynesia,Mataiva,Tahiti,air,309.81458489749895,60
+french_polynesia,Maupiti,Tahiti,air,310.9453718850738,227
+french_polynesia,Moorea,Tahiti,air,28.907187784844826,4055
+french_polynesia,Moorea,Tahiti,sea,28.907187784844826,4055
+french_polynesia,Nuku Hiva,Tahiti,air,1403.6885225868166,260
+french_polynesia,Raiatea,Tahiti,air,215.3205423873648,1373
+french_polynesia,Raivavae,Tahiti,air,731.2895727793552,60
+french_polynesia,Rangiroa,Tahiti,air,344.3135070077185,580
+french_polynesia,Rimatara,Tahiti,air,661.640242072236,30
+french_polynesia,Rurutu,Tahiti,air,580.034773106584,181
+french_polynesia,Tahiti,Tikehau,air,315.7632245491529,136
+french_polynesia,Tahiti,Tubuai,air,648.8767541779405,196
+french_polynesia,Tahiti,Ua Huka,air,1446.6331714633802,91
+french_polynesia,Tahiti,Ua Pou,air,1366.9417343873572,98
+french_polynesia,Fakarava,Tikehau,air,302.9156559106002,7
+french_polynesia,Raivavae,Tubuai,air,193.12770467645854,30
+french_polynesia,Ua Huka,Ua Pou,air,79.69894801362737,75
+french_polynesia,Hiva Oa,Ua Pou,air,124.96192308623496,7
+samoa,Faasaleleaga,Gagaemauga,road,33.50282407201145,661
+samoa,Gagaemauga,Gagaifoumauga,road,4.706130915902525,661
+samoa,Gagaifoumauga,Vaisigano,road,27.791563746178767,601
+samoa,Falealupo,Vaisigano,road,12.651124262075458,176
+samoa,Alataua i Sisifo,Falealupo,road,2.7845323961465587,176
+samoa,Alataua i Sisifo,Salega,road,10.819748111344607,302
+samoa,Palauli & Satupaitea,Salega,road,40.75520177417093,573
+samoa,Faasaleleaga,Palauli & Satupaitea,road,9.99297608742419,1625
+samoa,Aiga i le Tai,Faasaleleaga,sea,22.73963913487127,1776
+samoa,Aiga i le Tai,Falelatai & Samatau,road,5.994594536409001,520
+samoa,Falelatai & Samatau,Lefaga & Faleaseela,road,10.418881738041563,520
+samoa,Lefaga & Faleaseela,Safata,road,14.991732597277618,718
+samoa,Safata,Siumu,road,6.872063020861494,408
+samoa,Falealili,Siumu,road,10.99453147561879,408
+samoa,Falealili,Lotofaga,road,12.896303388162352,309
+samoa,Lepa,Lotofaga,road,5.352332619723443,233
+samoa,Aleipata Itupa i Luga,Lepa,road,7.993954776039504,214
+samoa,Aleipata Itupa i Lalo,Aleipata Itupa i Luga,road,2.2523930095211173,214
+samoa,Aleipata Itupa i Lalo,Vaa o Fonoti,road,16.08856873370889,224
+samoa,Anoamaa,Vaa o Fonoti,road,6.512235739998716,224
+samoa,Anoamaa,Vaimauga,road,18.92316181244311,1613
+samoa,Faleata,Vaimauga,road,7.9798740004274284,5044
+samoa,Faleata,Sagaga,road,14.706109204193151,4299
+samoa,Aana Alofi,Sagaga,road,6.220183147848709,2550
+samoa,Aana Alofi,Aiga i le Tai,road,3.110106824311501,940

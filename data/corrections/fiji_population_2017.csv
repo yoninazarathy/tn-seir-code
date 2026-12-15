@@ -1,0 +1,16 @@
+community,value_in_data,census_2017,source,status
+Nadi,59717,59717,tikina Nadi (Ba),match
+Vuda(Lautoka) + Vuda(Bounty Island) + Vuda(Treasure/Beachconber),98264+600+400,99264,tikina Vuda (Ba),match (split across three nodes)
+Naviti(Paradise/MantaRay/Barefoot) + Naviti,2410+500,2910,tikina Naviti (Ba),match (split)
+Yasawa,2226,2226,tikina Yasawa (Ba),match
+Malolo (four nodes),1961+300+800+150,3211,tikina Malolo (Nadroga-Navosa),match (split)
+Suva,94088,94088,tikina Suva (Rewa),match
+Serua,16366,16366,tikina Serua (Serua),match
+Tavuki,4033,4033,tikina Tavuki (Kadavu),match
+Kadavu,10869,6836,Kadavu province 10869 includes Tavuki 4033,CORRECTED (double count)
+Moala; Lakeba; Cicia,1383; 1557; 1028,same,tikinas (Lau),match
+Lomaloma/Mualevu,1753,915+838,tikinas Lomaloma + Mualevu (Lau),match
+Ovalau; Koro; LomaivitiOtherIslands,9606; 2937; 230,same,tikinas (Lomaiviti),match
+Wainikeli,4486,4486,tikina Wainikeli (Cakaudrove),match
+Sawakasa,53614,64544-10930,Tailevu province minus Nakelo tikina (Natovi jetty catchment),consistent (label is the jetty's tikina)
+Bua/Macuata/Cakaudrove,124994,125094,Bua 15489 + Macuata 65978 + Cakaudrove 50447 - Wainikeli 4486 - Rabi 2334,100 apart; left as is
