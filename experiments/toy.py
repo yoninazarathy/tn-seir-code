@@ -79,7 +79,7 @@ LAND, COAST = "#ece8df", "#cfc9bc"
 a = ax[0]
 a.add_patch(Polygon(blob(0.15, 0.25, 1.2, 0.6, 0.10, 3), closed=True, fc=LAND, ec=COAST, lw=0.8, zorder=0))
 a.add_patch(Polygon(blob(1.0, -1.05, 0.28, 0.2, 0.15, 7), closed=True, fc=LAND, ec=COAST, lw=0.8, zorder=0))
-pos = {"Port town": (-0.6, 0.15), "Inland town": (0.8, 0.4), "Outer island": (1.0, -1.05)}
+pos = {"Port town": (-0.86, -0.11), "Inland town": (0.8, 0.4), "Outer island": (1.0, -1.05)}
 (px, py), (ix, iy), (ox, oy) = pos["Port town"], pos["Inland town"], pos["Outer island"]
 FS = 7.5
 a.plot([px, ix], [py, iy], color=GREY, lw=3.2, solid_capstyle="round", zorder=1)
@@ -87,7 +87,7 @@ ang = np.degrees(np.arctan2(iy - py, ix - px))
 a.text((px + ix) / 2 + 0.05, (py + iy) / 2 - 0.1, "road, 1,500/day", ha="center", va="top", fontsize=FS,
        color=INK, rotation=ang, rotation_mode="anchor")
 a.plot([px, ox], [py, oy], color=GREY, lw=1.0, ls=(0, (3, 2.5)), zorder=1)
-a.text((px + ox) / 2 + 0.12, (py + oy) / 2 - 0.12, "ferry, 15/day", ha="left", va="top", fontsize=FS, color=INK)
+a.text((px + ox) / 2 + 0.05, (py + oy) / 2 + 0.05, "ferry, 15/day", ha="left", va="bottom", fontsize=FS, color=INK)
 for k, nm in enumerate(NAMES):
     x, y = pos[nm]
     a.scatter([x], [y], s=40 + n[k] / 110, color=COL[nm], zorder=3, edgecolor="white", lw=1.5)
